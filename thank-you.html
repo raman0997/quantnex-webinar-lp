@@ -18,7 +18,7 @@ try{if(!sessionStorage.getItem('qn_lead_sent')){fbq('track','Lead',{content_name
 .ty .ok{width:96px;height:96px;margin:0 auto 18px;border-radius:50%;background:var(--grn);color:var(--bg);font-size:60px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 50px #00e08a88}
 .ty h1{font-size:40px}.ty p{color:#dfe6f3;font-size:19px;margin:10px 0}
 .steps{text-align:left;margin:24px 0}.steps div{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0;font-weight:600}
-.tg{background:linear-gradient(180deg,#3fb6ff,#1d8fe0);color:#fff;box-shadow:0 10px 30px #1d8fe055}
+.wa{background:linear-gradient(180deg,#3ee27a,#1fb956);color:#04060c;box-shadow:0 10px 30px #25d36655}
 </style>
 </head>
 <body>
@@ -28,14 +28,15 @@ try{if(!sessionStorage.getItem('qn_lead_sent')){fbq('track','Lead',{content_name
   <h1>Congratulations<span id="nm"></span>! 🎉</h1>
   <p>Your <b>FREE Webinar Seat</b> is booked.</p>
   <div class="steps">
-    <div>1️⃣ <b>Join our Telegram channel</b> using the button below – you'll get the webinar link and updates there.</div>
-    <div>2️⃣ The webinar date, time and Zoom link will also be sent to you on WhatsApp.</div>
-    <div>3️⃣ Join the webinar on time and keep a notebook handy 📒</div>
+    <div>1️⃣ <b>Join our WhatsApp group</b> using the button below – the webinar date, time and Zoom link will be shared there.</div>
+    <div>2️⃣ Join the webinar on time and keep a notebook handy 📒</div>
   </div>
-  <a class="btn big tg" href="https://telegram.me/+EBDWCV27NSUwNmM1" target="_blank" rel="noopener">JOIN TELEGRAM CHANNEL ✈️</a>
+  <a class="btn big wa" id="wa" href="https://chat.whatsapp.com/LVh4CmpbyL1Cd7sW47odCm" rel="noopener">JOIN WHATSAPP GROUP 💬</a>
+  <p class="tiny" style="margin-top:10px">Redirecting you to the WhatsApp group in <b id="cd">5</b> seconds…</p>
   <p class="tiny" style="margin-top:16px">Any questions? Support: <a href="https://telegram.me/Quantnexsupport" target="_blank" rel="noopener">Telegram @Quantnexsupport</a></p>
 </main>
 <footer class="wrap" style="padding-bottom:30px"><p class="disc">For educational purposes only. Investments in securities market are subject to market risks. No guaranteed returns.</p></footer>
 <script>try{const n=sessionStorage.getItem('qn_name');if(n)document.getElementById('nm').textContent=', '+n}catch(e){}</script>
+<script>let c=5;const t=setInterval(()=>{c--;document.getElementById('cd').textContent=c;if(c<=0){clearInterval(t);location.href='https://chat.whatsapp.com/LVh4CmpbyL1Cd7sW47odCm'}},1000);</script>
 </body>
 </html>
