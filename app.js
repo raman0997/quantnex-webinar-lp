@@ -17,10 +17,10 @@ form.addEventListener('submit', async (e) => {
   const name = form.name.value.trim();
   const phone = form.phone.value.trim();
   const email = form.email.value.trim();
-  if (name.length < 2) { err.textContent = 'कृपया अपना पूरा नाम लिखें.'; form.name.focus(); return; }
-  if (!/^[6-9]\d{9}$/.test(phone)) { err.textContent = 'कृपया सही 10 digit WhatsApp number डालें.'; form.phone.focus(); return; }
-  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'Email सही नहीं है (या खाली छोड़ दें).'; form.email.focus(); return; }
-  if (!form.consent.checked) { err.textContent = 'Webinar updates पाने के लिए consent box tick करें.'; return; }
+  if (name.length < 2) { err.textContent = 'Please enter your full name.'; form.name.focus(); return; }
+  if (!/^[6-9]\d{9}$/.test(phone)) { err.textContent = 'Please enter a valid 10-digit WhatsApp number.'; form.phone.focus(); return; }
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'Please enter a valid email (or leave it blank).'; form.email.focus(); return; }
+  if (!form.consent.checked) { err.textContent = 'Please tick the consent box to receive webinar updates.'; return; }
 
   sub.disabled = true; sub.textContent = 'Registering...';
   const data = new URLSearchParams({
