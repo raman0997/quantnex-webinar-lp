@@ -90,6 +90,19 @@ fbq('init','1838299548299316');fbq('track','PageView');
 
 <a class="sticky btn wa-link" href="#">JOIN WHATSAPP 💬</a>
 
+
+<div class="modal" id="modal" aria-hidden="true">
+  <form class="card mcard" id="lead" novalidate>
+    <button type="button" class="mclose" id="mclose" aria-label="Close">✕</button>
+    <div class="card-h"><h2>Join the <span class="grn">WhatsApp</span> Group</h2><small style="color:var(--mut)">Free demo of Quantnex Liquidity Indicator</small></div>
+    <label>Full Name *<input name="name" required autocomplete="name" placeholder="e.g. Rahul Sharma"></label>
+    <label>WhatsApp Number *<div class="ph"><span>+91</span><input name="phone" required inputmode="numeric" maxlength="10" autocomplete="tel-national" placeholder="10 digit mobile number"></div></label>
+    <label class="chk"><input type="checkbox" name="consent" checked required> I agree to receive updates from QuantNex Trading via WhatsApp/Call/SMS.</label>
+    <div class="err" id="err"></div>
+    <button class="btn big" type="submit" id="sub">JOIN WHATSAPP GROUP 💬</button>
+  </form>
+</div>
+
 <script src="/app.js"></script>
 </body>
 </html>

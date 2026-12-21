@@ -84,3 +84,8 @@ footer .disc{font-size:12px;color:#7c879b}
 #chart{width:100%;height:auto;display:block}
 .ch-note{font-size:12px;color:#7c879b;text-align:center;margin-top:6px}
 .hero-l .btn.big{max-width:520px;margin-top:6px}
+
+.modal{position:fixed;inset:0;background:#000c;display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
+.modal.open{display:flex}
+.mcard{position:relative;width:100%;max-width:440px;top:auto}
+.mclose{position:absolute;top:10px;right:14px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
