@@ -71,8 +71,16 @@ footer .disc{font-size:12px;color:#7c879b}
  .hero-l{display:contents}.hero>.hero-r{order:1}.hero .vid{order:2}
  .btn.sm{white-space:nowrap}
  .hero .pill{justify-self:start}.hero h1{margin:4px 0}
- .brand{font-size:16px;gap:8px}.logo{width:32px;height:32px;font-size:20px}
+ .brand{font-size:15px;gap:7px}
+ .btn.sm{font-size:13px;padding:8px 12px}
+ .hero-l .btn.big{font-size:20px}.logo{width:32px;height:32px;font-size:20px}
  .sec{font-size:30px}
  .sticky{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:50;font-size:20px;padding:14px}
 }
 @media(max-width:480px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+.chartcard{background:linear-gradient(180deg,#0f1a2e,#0a1120);border:2px solid var(--line);border-radius:24px;padding:18px;box-shadow:0 30px 80px #000a}
+.ch-top{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--mut);font-size:15px;margin-bottom:8px}
+.ch-top .tag{background:#00e08a22;color:var(--grn);padding:2px 10px;border-radius:8px;border:1px solid #00e08a55}
+#chart{width:100%;height:auto;display:block}
+.ch-note{font-size:12px;color:#7c879b;text-align:center;margin-top:6px}
+.hero-l .btn.big{max-width:520px;margin-top:6px}
